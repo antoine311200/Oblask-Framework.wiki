@@ -3,4 +3,8 @@
 * [Home](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki)
 
 ### [Audio](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Audio)
-* [#Playlist](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Audio/Playlist)
+* [Playlist](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Audio/Playlist)
+
+### Input
+
+### User Interface
