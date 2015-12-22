@@ -16,3 +16,10 @@
 ###Index 
 
  * [Accueil](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Accueil)
+
+### Audio
+* [Playlist](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Audio/PlaylistFR)
+
+### Input
+
+### User Interface
