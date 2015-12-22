@@ -5,8 +5,8 @@ Le constructeur prend un paramètre, une liste de chemin menant aux fichiers son
 
 ```typescript
 let mySounds = [
-   new Sup.Audio.SoundPlayer("your sound 1"), 
-   new Sup.Audio.SoundPlayer("your sound 2")
+   "your sound 1", 
+   "your sound 2"
 ];
 let myPlaylist = new Oblask.Audio.Playlist(mySounds);
 ```
@@ -73,10 +73,23 @@ Ajoute un nouveau son à la fin de la liste des sons.
 ```typescript
 //[...] Initialisation...
 
-myPlaylist.add(new Sup.Audio.SoundPlayer("sound special"));
+myPlaylist.add("sound special");
 
-let sound = new Sup.Audio.SoundPlayer("one more sound")
+let sound = "one more sound";
 myPlaylist.add(sound);
+```
+
+##replace(sound: string, index: number)
+Pour remplacer un son dans la liste. Permet de créer un nouveau son à un index encore indéfini (par exemple si on a une liste de deux sons il est possible de créer un nouveau son à la position 4 avec cette méthode, alors les index 2 et 3 seront _null_)
+
+```typescript
+
+//Le son à l'index 1 sera remplacé dans le cas de cette playlist
+// -> "your sound 2" sera maintenant "nouveau son"
+myPlaylist.replace("nouveau son", 1)
+
+//Crée un son à l'index 5 donc les index 2, 3 et 4 seront initializé à _null_
+myPlaylist.replace("encore un son", 5);
 ```
 
 ##remove(index: number)
@@ -99,3 +112,40 @@ Pour supprimer tous les sons de la playlist.
 //Supprime tous les sons
 myPlaylist.removeAll();
 ```
+
+##isPlaying(index?: string)
+Retourne si l'index ou tous les sons sont joués ou non.
+
+```typescript
+myPlaylist.isPlaying(1); //retourne _false_
+
+myPlaylist.play(1);
+myPlaylist.isPlaying(1); //retourne _true_
+```
+
+##setTimer(time: number, loop: boolean, action: string, ...args)
+Enclenche un timer qui fait une action au bout d'un certains temps donné. Peut être boubler avec le paramètre _loop_.
+Action :
+ * play, playAll
+ * pause, stop
+ * add, replace, remove, removeAll
+A placer dans l'**update()**. **...args** correspond aux arguments que prend la fonction de l'action.
+
+```typescript
+update() {
+  //Joue le son à l'index 1 tous les 600 tics (~10sec)
+  playlist.setTimer(600, true, "play", 1);
+}
+```
+
+##replay(index: number, timer?: number)
+Rejoue un son tout les _timer_ secondes = _setTimer(timer, true, "play", index)
+Si _timer_ n'est pas définie le son est booclé quand il se finit.
+
+```typescript
+//Rejoue le son à l'index 0 toutes les 12 secondes.
+myPlaylist.replay(0, 12);
+```
+
+##setVolume(index?: number)/getVolume()
+Définie ou retourne les volumes d'un son ou de tous les sons.
