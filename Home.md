@@ -3,7 +3,7 @@
 # Oblask
 It's my API for Superpowers which I can use to create gale and many other things with my team.
 
-#[EN]
+##[EN]
 
 ### Index
 * [Home](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Main)
@@ -14,7 +14,7 @@ It's my API for Superpowers which I can use to create gale and many other things
 ### Input
 ### User Interface
 
-#[FR]
+##[FR]
 
 ###Index 
  * [Accueil](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Accueil)
