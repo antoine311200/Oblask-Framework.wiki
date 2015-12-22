@@ -1,7 +1,7 @@
 # Playlist
 It's a class to create and manage playlist, you can use it very easily.
-###constructor(sounds: Sup.Audio.SoundPlayer[])
-The class constructor takes one parameter which is a list of SoundPlayer in Superpowers Audio API.
+###constructor(sounds: string, multiple?: boolean)
+The class constructor takes one parameter which is a list of SoundPlayer path in Superpowers Audio API. The optional is to allow same sound at different index or not.
 
 ```typescript
 let mySounds = [
