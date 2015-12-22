@@ -1,4 +1,4 @@
-#EN
+#[EN]
 
 ### Index
 
@@ -11,7 +11,7 @@
 
 ### User Interface
 
-#FR
+#[FR]
 
 ###Index 
 
