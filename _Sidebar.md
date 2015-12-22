@@ -2,7 +2,7 @@
 
 ### Index
 
-* [Home](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki)
+* [Home](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Home)
 
 ### Audio
 * [Playlist](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Audio/Playlist)
