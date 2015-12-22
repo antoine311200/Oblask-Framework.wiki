@@ -1,7 +1,7 @@
 # Playlist
 C'est une classe qui permet de gérer et de créer des listes de son (playlist) très facilement.
-###constructor(sounds: string[])
-Le constructeur prend un paramètre, une liste de chemin menant aux fichiers sonores..
+###constructor(sounds: string[], multiple?: boolean)
+Le constructeur prend un paramètre, une liste de chemin menant aux fichiers sonores.. Et un optionnel permettant d'accepter les sons egaux à différents index. (CF. enableMultiple())
 
 ```typescript
 let mySounds = [
@@ -147,5 +147,55 @@ Si _timer_ n'est pas définie le son est booclé quand il se finit.
 myPlaylist.replay(0, 12);
 ```
 
-##setVolume(index?: number)/getVolume()
+##setVolume(index?: number) / getVolume()
 Définie ou retourne les volumes d'un son ou de tous les sons.
+
+##setPan(index?: number) / getPan()
+Définie ou retourne le pan d'un son ou de tous les sons.
+
+##setPitch(index?: number) / getPitch()
+Définie ou retourne le pitch d'un son ou de tous les sons.
+
+##setLoop(value: boolean, index?: number)
+Définie si un son (ou tous) seront répétés.
+
+##getState(index?: number)
+Retourne le Sup.Audio.SoundPlayer.State (Paused, Played, Stopped) d'un son ou de tous.
+
+##getPath(index?: number)
+Renvoie le chemin de l'asset d'un son ou de tous.
+
+##getSounds()
+Obtient une liste de tous les sons de la playlist.
+
+##enableMultiple(restore?: boolean)
+Permet d'avoir des sons égaux à différents index. True par défaut. Si la liste a été formatter par un **disableMultiple()** il est possible de la recupérer en mettant à true restore.
+
+##disableMultiple()
+Désactive les sons multiples et formatte la liste de sons pour qu'il n'y est plus de doublons. (Garde en mémoire l'ancienne liste pour la restaurer au besoin).
+
+```typescript
+myPlaylist.add("your sound 4");
+myPlaylist.add("your sound 4");
+myPlaylist.disableMultiple();
+
+Oblask.System.log(myPlaylist.getPaths()); // ["your sound 1, "your sound 2, "your sound 4"]
+
+myPlaylist.enableMultiple(true);
+Oblask.System.log(myPlaylist.getPaths()); // ["your sound 1, "your sound 2, "your sound 4", "your sound 4"]
+```
+
+##checkDouble()
+Vérifie si la liste comporte des doublons et renvoie une liste des doublons présents.
+
+##getIndex(sound: string)
+Trouve l'index d'un son en fonction de son chemin d'accès (chemin de l'asset).
+Si la liste permet d'avoir des sons multiples alors si l'index est multiple une liste sera renvoyée.
+
+```typescript
+//...
+myPlaylist.getIndex("your sound 1"); //Retourne 0
+
+myPlaylist.add("your sound 1");
+myPlaylist.getIndex("yoursound 1"); //Renvoie [0, 2]
+```
