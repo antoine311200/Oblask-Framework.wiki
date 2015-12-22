@@ -20,7 +20,7 @@ It's my API for Superpowers which I can use to create gale and many other things
  * [Accueil](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Accueil)
 
 ### Audio
- * [Playlist](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Audio/PlaylistFR)
+ * [Playlist](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/PlaylistFR)
 
 ### Input
 ### User Interface
