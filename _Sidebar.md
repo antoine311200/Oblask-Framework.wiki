@@ -18,7 +18,7 @@
  * [Accueil](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Accueil)
 
 ### Audio
-* [Playlist](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Audio/PlaylistFR)
+* [Playlist](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/PlaylistFR)
 
 ### Input
 
