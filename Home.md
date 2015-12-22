@@ -7,8 +7,10 @@ It's my API for Superpowers which I can use to create gale and many other things
 
 ### Index
 * [Home](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Main)
+
 ### Audio
 * [Playlist](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Audio/Playlist)
+
 ### Input
 ### User Interface
 
@@ -16,7 +18,9 @@ It's my API for Superpowers which I can use to create gale and many other things
 
 ###Index 
  * [Accueil](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Accueil)
+
 ### Audio
  * [Playlist](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki/Audio/PlaylistFR)
+
 ### Input
 ### User Interface
