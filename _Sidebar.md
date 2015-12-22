@@ -1,3 +1,4 @@
+# [Home](https://github.com/NattackDev/Oblask-API-for-Superpowers/wiki)
 #[EN]
 
 ### Index
