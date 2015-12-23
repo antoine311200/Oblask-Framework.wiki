@@ -1,7 +1,7 @@
 # Welcome to the Oblask-API-for-Superpowers wiki!
 
 # Oblask
-It's my API for Superpowers which I can use to create gale and many other things with my team.
+It's my API for Superpowers which I can use to create game and many other things with my team.
 
 ##[EN]
 
